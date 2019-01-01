@@ -19,6 +19,7 @@ The zipped archive also contains a few example models that can be interesting to
 
 When first starting the tool, you will see the screen below.
 
+![Picture of start screen](https://github.com/AndersKaareEide/MCGAL/blob/master/wiki/pics/startscreen.PNG)
 
 The models are visualized as circular states, with the propositions listed below each state. The lines between states indicate which states are considered indistinguishable, with the list of agents the relation is valid for written below each line. 
 
@@ -42,3 +43,6 @@ Dual operators and biimplications are not currently supported directly.
 
 The tool also features an interactive 'stepping' mode for checking formulas, where you can go through the checking process step-by-step in order to visualize how the program checks each part of the formula.
 
+![Picture of stepping mode](https://github.com/AndersKaareEide/MCGAL/blob/master/wiki/pics/Debuggershowcase.PNG)
+
+When you click 'step through' and select a state in your model, the tool will open a third tab where you manage agents and props. From here, you can skip to any step of the checking process and see the valuations of each subformula change for each step and which symbol and state the stepper is currently checking.
